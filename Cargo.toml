@@ -11,3 +11,8 @@ leptos_router = { version = "0.8.12" }
 console_error_panic_hook = "0.1.7"
 web-sys = { version = "0.3.104", features = ["default", "File"] }
 uuid = { version = "1.25.0", features = ["v4", "js"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = { version = "1.0.154" }
+gloo-net = { version = "0.8.0" }
+thiserror = "2.0.21"
+chrono = { version = "0.4.45", features = ["serde"] }

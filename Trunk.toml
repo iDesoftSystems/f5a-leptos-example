@@ -1,2 +1,5 @@
 [tools]
 tailwindcss = "4.3.3"
+
+[serve]
+port = 8081
